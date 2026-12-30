@@ -1,1 +1,12 @@
-{"title":"Sekiro: Shadows Die Twice","genre":"Action-adventure game","description":"Play as Wolf, a one-armed shinobi in late Sengoku-era Japan, using posture-breaking swordplay, a prosthetic arm and resurrection to rescue his divine heir."}
+{
+  "title": "Sekiro: Shadows Die Twice",
+  "genre": "Action-adventure game",
+  "description": "Play as Wolf, a one-armed shinobi in late Sengoku-era Japan, using posture-breaking swordplay, a prosthetic arm and resurrection to rescue his divine heir.",
+  "logo": "https://static0.fextralifeimages.com/file/sekiroshadowsdietwice/logo.png?v=1789489027",
+  "knowledgeHubs": [
+    {
+      "url": "https://sekiroshadowsdietwice.wiki.fextralife.com/Sekiro+Shadows+Die+Twice+Wiki",
+      "title": "Sekiro Wiki"
+    }
+  ]
+}

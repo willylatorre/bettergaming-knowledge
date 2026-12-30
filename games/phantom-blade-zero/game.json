@@ -1,1 +1,20 @@
-{"title":"Phantom Blade Zero","genre":"Action role-playing game","description":"Play as Soul, a framed assassin with 66 days to live, in fast Wuxia \"Kungfupunk\" combat across the Phantom World."}
+{
+  "title": "Phantom Blade Zero",
+  "genre": "Action role-playing game",
+  "description": "Play as Soul, a framed assassin with 66 days to live, in fast Wuxia \"Kungfupunk\" combat across the Phantom World.",
+  "logo": "https://static0.fextralifeimages.com/file/phantomblade0/logo.png?v=1790624123",
+  "knowledgeHubs": [
+    {
+      "url": "https://phantombladezero.wiki.fextralife.com/Phantom_Blade_Zero_Wiki",
+      "title": "Phantom Blade Zero Wiki"
+    },
+    {
+      "url": "https://phantombladezero.wiki.fextralife.com/Combat",
+      "title": "Fextralife Combat guide"
+    },
+    {
+      "url": "https://phantombladezero.wiki.fextralife.com/Game_Progress_Route",
+      "title": "Fextralife Game Progress Route"
+    }
+  ]
+}

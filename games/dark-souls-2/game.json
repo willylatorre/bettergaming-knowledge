@@ -1,1 +1,12 @@
-{"title":"Dark Souls II","genre":"Action role-playing game","description":"Bear the curse through the ruined kingdom of Drangleic, gathering great souls and mastering deliberate, stamina-driven combat in the Scholar of the First Sin edition."}
+{
+  "title": "Dark Souls II",
+  "genre": "Action role-playing game",
+  "description": "Bear the curse through the ruined kingdom of Drangleic, gathering great souls and mastering deliberate, stamina-driven combat in the Scholar of the First Sin edition.",
+  "logo": "https://static0.fextralifeimages.com/file/darksouls2/logo.png?v=1782845417",
+  "knowledgeHubs": [
+    {
+      "url": "https://darksouls2.wiki.fextralife.com/Dark+Souls+2+Wiki",
+      "title": "Dark Souls II Wiki"
+    }
+  ]
+}

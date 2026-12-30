@@ -1,1 +1,12 @@
-{"title":"Demon's Souls","genre":"Action role-playing game","description":"Enter the fog-shrouded kingdom of Boletaria, slay demons to claim their souls and decide whether the Old One is lulled back to sleep or embraced."}
+{
+  "title": "Demon's Souls",
+  "genre": "Action role-playing game",
+  "description": "Enter the fog-shrouded kingdom of Boletaria, slay demons to claim their souls and decide whether the Old One is lulled back to sleep or embraced.",
+  "logo": "https://static0.fextralifeimages.com/file/demonssouls/logo.png?v=1789507528",
+  "knowledgeHubs": [
+    {
+      "url": "https://demonssouls.wiki.fextralife.com/Demon%27s_Souls_Wiki",
+      "title": "Demon's Souls Wiki"
+    }
+  ]
+}
