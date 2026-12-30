@@ -1,1 +1,36 @@
-{"title":"Final Fantasy Resonance","genre":"Role-playing game","description":"Explore Olderion and beyond, plan your party and make the most of Visions."}
+{
+  "title": "Final Fantasy Resonance",
+  "genre": "Role-playing game",
+  "description": "Explore Olderion and beyond, plan your party and make the most of Visions.",
+  "logo": "https://www.jp.square-enix.com/tgs26/assets/img/FFRS-02_Z1e5noS.webp",
+  "knowledgeHubs": [
+    {
+      "url": "https://ffresonance.wiki/",
+      "title": "FF Resonance Wiki"
+    },
+    {
+      "url": "https://mgn.gg/ffresonance/",
+      "title": "MGN guides"
+    },
+    {
+      "url": "https://srpgguides.com/final-fantasy-resonance/",
+      "title": "SRPG Guides"
+    },
+    {
+      "url": "https://vi.ki/ffresonance/",
+      "title": "Vi.ki Final Fantasy Resonance wiki"
+    },
+    {
+      "url": "https://game8.co/games/Final-Fantasy-Resonance",
+      "title": "Game8 Final Fantasy Resonance guide"
+    },
+    {
+      "url": "https://www.rpgsite.net/guide/21486-final-fantasy-resonance-walkthrough-100-items-all-achievements-tablet-shards-step-by-step-guide",
+      "title": "RPG Site 100% walkthrough"
+    },
+    {
+      "url": "https://primagames.com/tips/best-builds-tier-list-in-final-fantasy-resonance",
+      "title": "Prima Games build tier list"
+    }
+  ]
+}

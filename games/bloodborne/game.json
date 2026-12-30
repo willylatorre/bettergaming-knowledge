@@ -1,1 +1,12 @@
-{"title":"Bloodborne","genre":"Action role-playing game","description":"Hunt beasts and eldritch horrors through the Gothic city of Yharnam as a hunter bound to the Hunter's Dream."}
+{
+  "title": "Bloodborne",
+  "genre": "Action role-playing game",
+  "description": "Hunt beasts and eldritch horrors through the Gothic city of Yharnam as a hunter bound to the Hunter's Dream.",
+  "logo": "https://static0.fextralifeimages.com/file/bloodborne/logo.png?v=1787695890",
+  "knowledgeHubs": [
+    {
+      "url": "https://bloodborne.wiki.fextralife.com/Bloodborne+Wiki",
+      "title": "Bloodborne Wiki"
+    }
+  ]
+}
