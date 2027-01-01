@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "knowledgeHubs": [
+    {
+      "url": "https://www.zeldadungeon.net/wiki/The_Legend_of_Zelda%3A_A_Link_to_the_Past",
+      "title": "Zelda Dungeon Wiki — A Link to the Past"
+    },
+    {
+      "url": "https://www.zeldacavern.net/a-link-to-the-past/walkthrough",
+      "title": "Zelda Cavern — version-aware walkthrough"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/The-Legend-of-Zelda-A-Link-to-the-Past-841179.html",
+      "title": "Nintendo — SNES game description",
+      "kind": "web"
+    },
+    {
+      "url": "https://www.nintendo.co.jp/clvs/manuals/common/pdf/CLV-P-SAAEE.pdf",
+      "title": "Nintendo — SNES manual",
+      "kind": "web"
+    },
+    {
+      "url": "https://www.zeldadungeon.net/wiki/A_Link_to_the_Past_Items",
+      "title": "Zelda Dungeon Wiki — items",
+      "kind": "web"
+    },
+    {
+      "url": "https://www.zeldadungeon.net/wiki/A_Link_to_the_Past_Dungeons",
+      "title": "Zelda Dungeon Wiki — dungeons",
+      "kind": "web"
+    },
+    {
+      "url": "https://www.nintendo.com/en-gb/Games/Game-Boy-Advance/The-Legend-of-Zelda-A-Link-to-the-Past-Four-Swords-267475.html",
+      "title": "Nintendo — GBA edition",
+      "kind": "web"
+    }
+  ]
+}

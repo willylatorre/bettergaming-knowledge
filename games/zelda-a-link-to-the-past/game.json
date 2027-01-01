@@ -1,0 +1,16 @@
+{
+  "title": "The Legend of Zelda: A Link to the Past",
+  "genre": "Action-adventure",
+  "description": "The classic SNES overhead Zelda adventure spanning the Light and Dark Worlds, with dungeon puzzles, equipment and optional secrets.",
+  "releaseDate": "1991-11-21",
+  "knowledgeHubs": [
+    {
+      "url": "https://www.zeldadungeon.net/wiki/The_Legend_of_Zelda%3A_A_Link_to_the_Past",
+      "title": "Zelda Dungeon Wiki — A Link to the Past"
+    },
+    {
+      "url": "https://www.zeldacavern.net/a-link-to-the-past/walkthrough",
+      "title": "Zelda Cavern — version-aware walkthrough"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Final Fantasy VII (1997)",
+  "genre": "Role-playing game",
+  "description": "The original turn-based role-playing adventure starring Cloud and allies, with Materia customization and Active Time Battle.",
+  "releaseDate": "1997-01-31",
+  "knowledgeHubs": [
+    {
+      "url": "https://www.rpgsite.net/games/151-final-fantasy-vii/guides",
+      "title": "RPG Site — original Final Fantasy VII guides"
+    },
+    {
+      "url": "https://www.rpgsite.net/guide/20383-final-fantasy-vii-walkthrough-100-missable-items-materia-all-achievements-enemy-skills-step-by-step-guide",
+      "title": "RPG Site — original game completion guide"
+    }
+  ]
+}
