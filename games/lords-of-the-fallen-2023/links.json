@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "knowledgeHubs": [
+    {
+      "url": "https://www.lordsofthefallen.com/news/version-2-5-out-now-the-final-major-update/",
+      "title": "Lords of the Fallen — official update notes"
+    },
+    {
+      "url": "https://www.neoseeker.com/lords-of-the-fallen-2023/walkthrough/Abandoned_Redcopse",
+      "title": "Neoseeker — early-game walkthrough"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://cigames.com/en/lords-of-the-fallen-is-out-now/",
+      "title": "CI Games — original release",
+      "kind": "web"
+    },
+    {
+      "url": "https://www.lordsofthefallen.com/news/lords-of-the-fallen-co-op-faq-shared-and-non-shared-progression-explained/",
+      "title": "Official co-op FAQ",
+      "kind": "web"
+    },
+    {
+      "url": "https://www.escapistmagazine.com/beginners-guide-to-lords-of-the-fallen-lotf/",
+      "title": "The Escapist — beginner systems (launch-era)",
+      "kind": "web"
+    },
+    {
+      "url": "https://www.neoseeker.com/lords-of-the-fallen-2023/walkthrough/Boss_-_Pieta_She_of_Blessed_Renewal",
+      "title": "Neoseeker — Pieta (launch-era)",
+      "kind": "web"
+    },
+    {
+      "url": "https://www.lordsofthefallen.com/news/lords-of-the-fallen-patch-notes-v2-0-101/",
+      "title": "Official second anniversary changes",
+      "kind": "web"
+    }
+  ]
+}

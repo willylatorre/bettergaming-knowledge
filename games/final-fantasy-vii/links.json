@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "knowledgeHubs": [
+    {
+      "url": "https://www.rpgsite.net/games/151-final-fantasy-vii/guides",
+      "title": "RPG Site — original Final Fantasy VII guides"
+    },
+    {
+      "url": "https://www.rpgsite.net/guide/20383-final-fantasy-vii-walkthrough-100-missable-items-materia-all-achievements-enemy-skills-step-by-step-guide",
+      "title": "RPG Site — original game completion guide"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.square-enix-games.com/en_GB/news/final-fantasy-vii-nintendo-switch-xbox-one-release-date",
+      "title": "Square Enix — original release and ports",
+      "kind": "web"
+    },
+    {
+      "url": "https://na.finalfantasy.com/topics/147",
+      "title": "Square Enix — Japanese release anniversary",
+      "kind": "web"
+    },
+    {
+      "url": "https://secure.cdn.us.playstation.com/manuals/classic/games/final-fantasy-vii-manual-en.pdf",
+      "title": "PlayStation — original manual",
+      "kind": "web"
+    },
+    {
+      "url": "https://jegged.com/Games/Final-Fantasy-VII/Tips-and-Tricks/Materia-Growth.html",
+      "title": "Jegged — Materia growth",
+      "kind": "web"
+    },
+    {
+      "url": "https://jegged.com/Games/Final-Fantasy-VII/Tips-and-Tricks/Leveling-Materia.html",
+      "title": "Jegged — leveling Materia",
+      "kind": "web"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "knowledgeHubs": [
+    {
+      "url": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-walkthrough-switch-2-remake",
+      "title": "Nintendo Life — Switch 2 walkthrough"
+    },
+    {
+      "url": "https://www.videogameschronicle.com/guide/zelda-oot-remake-complete-walkthrough-hub/",
+      "title": "VGC — remake guide hub"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.nintendo.com/us/whatsnew/its-time-experience-the-legend-of-zelda-ocarina-of-time-reborn-exclusively-for-nintendo-switch-2/",
+      "title": "Nintendo — release and features",
+      "kind": "web"
+    },
+    {
+      "url": "https://www.nintendolife.com/news/2026/09/icymi-ocarina-of-time-on-switch-2-enhances-links-adventure-with-jump-and-dash-controls",
+      "title": "Nintendo Life — movement and camera",
+      "kind": "web"
+    },
+    {
+      "url": "https://www.zeldaxtreme.com/ocarina-of-time-remake/walkthrough/",
+      "title": "Zelda Xtreme — remake walkthrough",
+      "kind": "web"
+    }
+  ]
+}
